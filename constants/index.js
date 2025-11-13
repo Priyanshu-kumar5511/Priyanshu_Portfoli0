@@ -49,14 +49,14 @@ const services = [
     title: "Problem Solving",
     icon: <ProblemSolvingIcon />,
   },
-  {
-    title: "Freelancer",
-    icon: <FreelancerIcon />,
-  },
-  {
-    title: "Leadership",
-    icon: <LeaderShipIcon />,
-  },
+  // {
+  //   title: "Freelancer",
+  //   icon: <FreelancerIcon />,
+  // },
+  // {
+  //   title: "Leadership",
+  //   icon: <LeaderShipIcon />,
+  // },
 ];
 
 const technologies = {
@@ -216,46 +216,47 @@ const technologies = {
 
 const experiences = [
   {
-    title: "Full Stack Developer",
-    company_name: "TPC Madhepura",
+    title: "Junior Php Developer",
+    company_name: "Techoriginator",
     icon: "/assets/company/TPC.png",
     iconBg: "#E6DEDD",
-    date: "January 2024 - Present",
+    date: "January 2025 - June 2025",
     points: [
-      "Currently serving as the Tech Lead of TPC Madhepura, responsible for guiding technical aspects, fostering collaboration, and contributing to strategic decisions.",
-      "Led induction programs, ensured new member alignment with TPC's mission, and provided technical mentorship.",
-      "Developed TPC website, enhancing the organization's online visibility.",
-      "Spearheaded promotional campaigns, actively engaged with the TPC community, and played a key role in planning and executing events.",
+      "Gained hands-on experience in full-stack web development over 6 months, focusing on both front-end and back-end technologies.",
+      "Developed and maintained web applications using PHP, integrating with MySQL databases.",
+      "Improved UI/UX using HTML, CSS, JavaScript, and Bootstrap to ensure responsive design across all devices.",
+      "Worked on SEO optimization techniques to enhance website visibility and performance.",
+      "Collaborated with the team to understand project requirements and deliver clean, efficient code.",
     ],
   },
 
   {
-    title: "Webcasting Technician",
-    company_name: "Tech team member at VMukti Solutions Pvt. Ltd. ",
+    title: "Frontend Web Developer",
+    company_name: "MAKEINDAS",
     icon: "/assets/company/VMukti.png",
     iconBg: "#E6DEDD",
-    date: "May 2024",
-    points: [
-      "Played a key role in providing technical support for live webcasting during the Lok Sabha elections. Managed smooth streaming operations and real-time monitoring of voting processes, ensuring transparency and timely reporting during the election period.",
-      "Successfully planned and executed induction programs, providing new members with crucial information about the organization's goals and values.",
-      "Played a crucial role in promoting VMukti events and actively collaborated with cross-functional teams to deliver high-quality projects, fostering teamwork and innovation.",
-      "Actively engaged with the VMukti community, assisted in workshops, and contributed to planning and managing VMukti events, ensuring their success and growth.",
+    date: "June 2024 - August 2022",
+    points:[
+      "During my three-month internship at MAKEINDAS, located within the Banaras Hindu University (BHU) campus, I had the unique opportunity to delve deep into the world of web development.",
+      "This offline internship provided a hands-on experience that allowed me to apply my theoretical knowledge in real-world projects, while also expanding my skill set in a dynamic and collaborative environment.",
+      "Developed high-performance, responsive web applications, resulting in an 80% improvement in page load times and a 50% increase in site speed scores.",
+      "Implemented smooth animations and responsive designs, enhancing user engagement and reducing bounce rates by 30%.",
     ],
   },
 
   {
-    title: "Qulity Engineer",
-    company_name: "Apprentice at Tata Motors Passenger Vehicle Pvt. Ltd. ",
+    title: "Web Development Intern",
+    company_name: "Internshala ",
     icon: "/assets/company/TATA-Motors.png",
     iconBg: "#E6DEDD",
-    date: "September 2022 - September 2023",
+    date: "August 2023 - October 2023",
     points: [
-      "Contributing to various automotive production processes, ensuring high-quality standards,and gaining hands-on experience in vehicle assembly. Collaborated with cross-functional teams to meet quality targets and improve operational efficiency.",
-      "Actively addressed client issues and queries, ensuring seamless integration with their platform and local cluster system.",
-      "Successfully planned and executed induction programs, providing new members with crucial information about the organization's goals and values.",
-      "Played a crucial role in promoting TATA Motors events and actively collaborated with cross-functional teams to deliver high-quality projects, fostering teamwork and innovation.",
-      "Actively engaged with the TATA Motors community, assisted in workshops, and contributed to planning and managing TATA Motors events, ensuring their success and growth.",
-    ],
+    "Seeking an 8-week internship to gain hands-on experience in full-stack web development.",
+    "Working on both frontend and backend projects using technologies like React.js, Node.js, and Express.js.",
+    "Building responsive and user-friendly interfaces with modern frameworks and libraries.",
+    "Collaborating with mentors and peers to enhance coding skills and project efficiency.",
+    "Applying best practices in web development to deliver optimized and scalable solutions."
+  ],
   },
 ];
 
@@ -288,34 +289,26 @@ const testimonials = [
 
 const projects = [
   {
-    name: "LISA AI assistant",
+    name: "Fake News Detection",
     description:
-      "LISA: A conversational AI assistant that understands natural language, performs tasks, answers questions, and integrates with devices to simplify daily life.",
+      "Synthetica's advanced neural network cuts through digital deception. Analyze text, URLs, and images to reveal manipulation, verify sources, and receive a multi-layered authenticity report in seconds. Step into a clearer reality.",
     tags: [
       {
-        name: "html",
+        name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "JavaScript",
-        color: "yellow-text-gradient",
+        name: "mongodb",
+        color: "green-text-gradient",
       },
       {
-        name: "tailwindcss",
+        name: "tailwind",
         color: "pink-text-gradient",
-      },
-      {
-        name: "fabricjs",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "liveblocks",
-        color: "yellow-text-gradient",
       },
     ],
     image: "/assets/projects/ChatBot.png",
-    source_code_link: "https://github.com/satyamshorrf/Lisa-Chatbot-Virtual-Assistant",
-    deployed_link: "https://satyamshorrf.github.io/Lisa-Chatbot-Virtual-Assistant/",
+    source_code_link: "https://github.com/Priyanshu-kumar5511",
+    deployed_link: "https://fakenews-ruby.vercel.app/",
   },
   {
     name: "Amazon Website",
@@ -344,13 +337,13 @@ const projects = [
       },
     ],
     image: "/assets/projects/amazon.jpg",
-    source_code_link: "https://github.com/satyamshorrf/Amazon",
+    source_code_link: "https://github.com/Priyanshu-kumar5511",
     deployed_link: "https://satyamshorrf.github.io/Amazon/",
   },
   {
-    name: "AI Virtual Girlfriend",
+    name: "Sasyarekha",
     description:
-      "In this project we will create a virtual girlfriend chatbot, but feel free to use what you'll learn to build your own support assistant, language teacher, or any ideas you have in mind!",
+      "Rooted in India’s eco-conscious heritage, Sasyarekha blends modern writing with sustainability. Our seed-embedded stationery lets your words grow into life — made in India, inspired by nature, crafted for tomorrow.",
     tags: [
       {
         name: "typescript",
@@ -385,11 +378,11 @@ const projects = [
         color: "blue-text-gradient",
       },
     ],
-    image: "/assets/projects/AI-Girlfriend.jpeg",
+    image: "/assets/projects/AI-Girlfriend.png",
     source_code_link:
-      "https://github.com/wass08/r3f-virtual-girlfriend-frontend",
+      "https://github.com/Priyanshu-kumar5511",
     deployed_link:
-      "#",
+      "https://sasyarekha.gt.tc/index.php/",
   },
   {
     name: "lazarev ",
@@ -431,7 +424,7 @@ const projects = [
     ],
     image: "/assets/projects/lazarev.png",
     source_code_link:
-      "https://github.com/satyamshorrf/lazarev",
+      "https://github.com/Priyanshu-kumar5511",
     deployed_link:
       "https://satyamshorrf.github.io/lazarev/",
   },
@@ -475,7 +468,7 @@ const projects = [
     ],
     image: "/assets/projects/3D-Animated.png",
     source_code_link:
-      "https://github.com/satyamshorrf/3D-Animated-Website",
+      "https://github.com/Priyanshu-kumar5511",
     deployed_link:
       "https://3-d-animated-website-ochre.vercel.app",
   },
@@ -520,120 +513,120 @@ const projects = [
     ],
     image: "/assets/projects/ThreeJS.png",
     source_code_link:
-      "https://github.com/satyamshorrf/Landing-Page-ThreeJS",
-    deployed_link:
-      "https://landing-page-three-js-eight.vercel.app",
+      "https://github.com/Priyanshu-kumar5511",
+    // deployed_link:
+    //   "https://landing-page-three-js-eight,
   },
-  {
-    name: "TPC Madhepura",
-    description:
-      "As a 2nd-year BCA student, you can create a Friend Circle website using HTML, CSS, and JavaScript. This project can allow users to connect with their friends and display their social media profiles. Key features can include: Profile Cards: Use HTML and CSS to design individual profile cards with each friend's name, picture, and social media icons linked to their accounts; Add Friends Feature: Implement a feature to add friends using a form and a Friends Mapping structure in JavaScript or backend logic; Responsive Design: Ensure the website works across devices using media queries and responsive layouts; Theme Customization: Allow users to customize the look of the website with light/dark themes; Interactive Features: Use JavaScript for animations, interactive menus, or showing/hiding details dynamically. This project can serve as a practical introduction to web development concepts and enhance your skills!",
-    tags: [
-      {
-        name: "typescript",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "3D-Models",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwindcss",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "node.js",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "tanstack/react-query",
-        color: "yellow-text-gradient",
-      },
-      {
-        name: "OpenAI",
-        color: "white-text-gradient",
-      },
-      {
-        name: "Elevenlabs",
-        color: "green-text-gradient",
-      },
-      {
-        name: "react/react-fiber",
-        color: "blue-text-gradient",
-      },
-    ],
-    image: "/assets/projects/TPC-Madhepura.png",
-    source_code_link:
-      "https://github.com/satyamshorrf/TPC-Madhepura",
-    deployed_link:
-      "https://tpc-madhepura.vercel.app",
-  },
-  {
-    name: "Responsive Construction Website",
-    description:
-  "Responsive Construction Website Design Using HTML CSS And JavaScript - Contains animations when scrolling. - Smooth scrolling in each section. - Developed first with the Mobile First methodology, then for desktop. - Compatible with all mobile devices and with a beautiful and pleasant user interface.",
-    tags: [
-      {
-        name: "typescript",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "3D-Models",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwindcss",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "node.js",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "tanstack/react-query",
-        color: "yellow-text-gradient",
-      },
-      {
-        name: "OpenAI",
-        color: "white-text-gradient",
-      },
-      {
-        name: "Elevenlabs",
-        color: "green-text-gradient",
-      },
-      {
-        name: "react/react-fiber",
-        color: "blue-text-gradient",
-      },
-    ],
-    image: "/assets/projects/construction.png",
-    source_code_link:
-      "https://github.com/satyamshorrf/Responsive-Construction-Website",
-    deployed_link:
-      "https://satyamshorrf.github.io/Responsive-Construction-Website/",
-  },
+  // {
+  //   name: "TPC Madhepura",
+  //   description:
+  //     "As a 2nd-year BCA student, you can create a Friend Circle website using HTML, CSS, and JavaScript. This project can allow users to connect with their friends and display their social media profiles. Key features can include: Profile Cards: Use HTML and CSS to design individual profile cards with each friend's name, picture, and social media icons linked to their accounts; Add Friends Feature: Implement a feature to add friends using a form and a Friends Mapping structure in JavaScript or backend logic; Responsive Design: Ensure the website works across devices using media queries and responsive layouts; Theme Customization: Allow users to customize the look of the website with light/dark themes; Interactive Features: Use JavaScript for animations, interactive menus, or showing/hiding details dynamically. This project can serve as a practical introduction to web development concepts and enhance your skills!",
+  //   tags: [
+  //     {
+  //       name: "typescript",
+  //       color: "blue-text-gradient",
+  //     },
+  //     {
+  //       name: "3D-Models",
+  //       color: "green-text-gradient",
+  //     },
+  //     {
+  //       name: "tailwindcss",
+  //       color: "pink-text-gradient",
+  //     },
+  //     {
+  //       name: "node.js",
+  //       color: "orange-text-gradient",
+  //     },
+  //     {
+  //       name: "tanstack/react-query",
+  //       color: "yellow-text-gradient",
+  //     },
+  //     {
+  //       name: "OpenAI",
+  //       color: "white-text-gradient",
+  //     },
+  //     {
+  //       name: "Elevenlabs",
+  //       color: "green-text-gradient",
+  //     },
+  //     {
+  //       name: "react/react-fiber",
+  //       color: "blue-text-gradient",
+  //     },
+  //   ],
+  //   image: "/assets/projects/TPC-Madhepura.png",
+  //   source_code_link:
+  //     "https://github.com/satyamshorrf/TPC-Madhepura",
+  //   deployed_link:
+  //     "https://tpc-madhepura.vercel.app",
+  // },
+  // {
+  //   name: "Responsive Construction Website",
+  //   description:
+  // "Responsive Construction Website Design Using HTML CSS And JavaScript - Contains animations when scrolling. - Smooth scrolling in each section. - Developed first with the Mobile First methodology, then for desktop. - Compatible with all mobile devices and with a beautiful and pleasant user interface.",
+  //   tags: [
+  //     {
+  //       name: "typescript",
+  //       color: "blue-text-gradient",
+  //     },
+  //     {
+  //       name: "3D-Models",
+  //       color: "green-text-gradient",
+  //     },
+  //     {
+  //       name: "tailwindcss",
+  //       color: "pink-text-gradient",
+  //     },
+  //     {
+  //       name: "node.js",
+  //       color: "orange-text-gradient",
+  //     },
+  //     {
+  //       name: "tanstack/react-query",
+  //       color: "yellow-text-gradient",
+  //     },
+  //     {
+  //       name: "OpenAI",
+  //       color: "white-text-gradient",
+  //     },
+  //     {
+  //       name: "Elevenlabs",
+  //       color: "green-text-gradient",
+  //     },
+  //     {
+  //       name: "react/react-fiber",
+  //       color: "blue-text-gradient",
+  //     },
+  //   ],
+  //   image: "/assets/projects/construction.png",
+  //   source_code_link:
+  //     "https://github.com/satyamshorrf/Responsive-Construction-Website",
+  //   deployed_link:
+  //     "https://satyamshorrf.github.io/Responsive-Construction-Website/",
+  // },
 ];
 
 const socials = [
   {
     id: "github",
     icon: <GithubIcon />,
-    link: "https://github.com/satyamshorrf",
+    link: "https://github.com/Priyanshu-kumar5511",
   },
   {
     id: "linkedin",
     icon: <LinkedInIcon />,
-    link: "https://www.linkedin.com/in/satyamshorrf/",
+    link: "www.linkedin.com/in/priyanshu-kumar-maurya-31174828a",
   },
   {
     id: "x",
     icon: <XIcon />,
-    link: "https://twitter.com/satyamshorrf",
+    link: "https://twitter.com/",
   },
   {
     id: "instagram",
     icon: <InstagramIcon />,
-    link: "https://instagram.com/satyamshorrf",
+    link: "https://www.instagram.com/priyanshu_maurya.55?igsh=amtwaWxjeDVyYWJ6",
   },
 ];
 

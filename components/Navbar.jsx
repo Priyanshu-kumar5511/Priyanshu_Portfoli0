@@ -28,7 +28,7 @@ function Navbar() {
 				<div className="sm:w-[500px] sm:h-[500px] xs:w-[400px] xs:h-[400px] w-[200px] h-[200px] dark:bg-[#2b2b42d2] bg-[#e0eaf0] flex justify-center items-center backdrop-blur-sm backdrop-filter bg-opacity-80 rounded-md modal">
 					<div className="relative w-[80%] h-[80%] rounded-md">
 						<Image
-							src="/assets/avatar.png"
+							src="/assets/logo1.jpg"
 							alt="avatar"
 							fill={true}
 							sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 20vw"
@@ -58,22 +58,22 @@ function Navbar() {
 							className="w-9 h-9 object-contain
                         rounded-full relative cursor-pointer"
 						>
-							<Image
-								src="/assets/avatar.png"
+							{/* <Image
+								src="/assets/logo1.jpg"
 								alt="avatar"
 								fill={true}
 								sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 20vw"
 								className="w-9 h-9 object-cover
                         rounded-full"
 								onClick={() => setAvatarToggle(!avatarToggle)}
-							/>
+							/> */}
 						</div>
 						<Link href="/">
 							<p className="dark:text-ctnPrimaryDark text-ctnPrimaryLight text-[18px] font-bold cursor-pointer flex ">
-								Satyam Shorrf &nbsp;
+							Priyanshu &nbsp;
 								<span className="lg:block hidden">
 									{" "}
-									| Engineer
+									
 								</span>
 							</p>
 						</Link>

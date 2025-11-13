@@ -28,11 +28,7 @@ function About() {
         className="mt-4 dark:text-ctnSecondaryDark text-gray-300 text-[17px] w-full leading-[30px] flex flex-col justify-between gap-6"
       >
         <div>
-        "Hello! I'm Satyam Shorrf, an engineering professional with a strong academic background in both Mechanical and Software Engineering. I'm currently pursuing a Bachelor of Software Engineering from T.P. College, Madhepura, with a score of 85.75% and a CGPA of 8.03. I also hold a Diploma in Mechanical Engineering from Exalt College of Polytechnic, Vaishali.
-
-As a software developer, I have experience in TypeScript, TailwindCSS, and JavaScript. I specialize in frameworks such as React, Node.js, Next.js, React-Three-Fiber, and Three.js. My knowledge extends to fundamental data structures and algorithms, making me well-versed in frontend web development.
-
-I'm actively learning and enhancing my knowledge and skills in cutting-edge technologies, including Machine Learning, Deep Learning, Artificial Intelligence, Blockchain, and OpenCV."
+       Hi! I’m Priyanshu Kumar, a passionate Frontend & Full-Stack Developer currently pursuing my MCA at Lovely Professional University. 🎓 I love creating beautiful and functional web experiences and have hands-on skills as a Frontend Developer, along with PHP, MySQL, CodeIgniter, C, C++, and Java. I’m also comfortable with Git, Figma, Canva, and enjoy solving problems, learning new things, and building cool projects that make an impact.
           
           <br className="sm:block hidden" />
           Let&apos;s collaborate to bring your ideas to life!
