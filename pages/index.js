@@ -48,7 +48,7 @@ function App({ loading }) {
       </div>
       <section className="relative z-0 flex md:flex-row flex-col-reverse w-full h-full overflow-hidden">
         <About />
-        {!isMobile && <PlayerContainer isMobile={isMobile} />}
+        {/* {!isMobile && <PlayerContainer isMobile={isMobile} />} */}
       </section>
       <Services />
       <Experience />

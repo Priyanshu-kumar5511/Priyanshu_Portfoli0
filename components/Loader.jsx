@@ -22,7 +22,7 @@ export function PreLoader() {
 	const [progress, setProgress] = useState(0);
 
 	useEffect(() => {
-		const updateProgress = () => {
+		const updateProgress = () => {	
 			for (let i = 0; i < 100; i++) {
 				setTimeout(() => {
 					setProgress(i);
